@@ -20,15 +20,15 @@
 
 ## دانلود
 
-**[نسخهٔ ۰٫۵٫۰ منتشر شد](https://github.com/cubepy/CubePilot/releases/tag/v0.5.0)**؛ انتقال قابل ادامه، نشست tmux، کلیدهای قابل تنظیم، سینی سیستم ویندوز، بررسی نسخهٔ جدید و مقایسهٔ سلامت سرور.
+**[نسخهٔ ۰٫۶٫۰ منتشر شد](https://github.com/cubepy/CubePilot/releases/tag/v0.6.0)**؛ نصب‌کنندهٔ ویندوز، اجرای تک‌نمونه، حفظ موقعیت پنجره و دریافت نصب‌کننده با بررسی صحت فایل.
 
 | اندروید | ویندوز |
 | :--- | :--- |
-| **[دانلود APK برای ARM64](https://github.com/cubepy/CubePilot/releases/download/v0.5.0/CubePilot_v0.5.0_arm64_v8a.apk)** | **[دانلود ZIP برای ویندوز x64](https://github.com/cubepy/CubePilot/releases/download/v0.5.0/CubePilot_v0.5.0_windows_x64.zip)** |
-| مناسب بیشتر گوشی‌های امروزی؛ اندروید ۸ به بالا | فایل را استخراج و `cubepilot.exe` را اجرا کنید |
-| [ARM سی‌ودو بیتی](https://github.com/cubepy/CubePilot/releases/download/v0.5.0/CubePilot_v0.5.0_armeabi_v7a.apk) · [x86_64](https://github.com/cubepy/CubePilot/releases/download/v0.5.0/CubePilot_v0.5.0_x86_64.apk) | ویندوز ۱۰ نسخهٔ 1809 به بالا، ۶۴ بیتی |
+| **[دانلود APK برای ARM64](https://github.com/cubepy/CubePilot/releases/download/v0.6.0/CubePilot_v0.6.0_arm64_v8a.apk)** | **[دانلود Setup برای ویندوز x64](https://github.com/cubepy/CubePilot/releases/download/v0.6.0/CubePilot_v0.6.0_windows_x64_setup.exe)** |
+| مناسب بیشتر گوشی‌های امروزی؛ اندروید ۸ به بالا | نصب برای حساب فعلی ویندوز؛ نسخهٔ ZIP نیز موجود است |
+| [ARM سی‌ودو بیتی](https://github.com/cubepy/CubePilot/releases/download/v0.6.0/CubePilot_v0.6.0_armeabi_v7a.apk) · [x86_64](https://github.com/cubepy/CubePilot/releases/download/v0.6.0/CubePilot_v0.6.0_x86_64.apk) | ویندوز ۱۰ نسخهٔ 1809 به بالا، ۶۴ بیتی |
 
-[راهنمای نصب](docs/installation.md) · [توضیحات نسخه و SHA-256](https://github.com/cubepy/CubePilot/releases/tag/v0.5.0) · [همهٔ نسخه‌ها](https://github.com/cubepy/CubePilot/releases)
+[راهنمای نصب](docs/installation.md) · [توضیحات نسخه و SHA-256](https://github.com/cubepy/CubePilot/releases/tag/v0.6.0) · [همهٔ نسخه‌ها](https://github.com/cubepy/CubePilot/releases)
 
 ## ابزارهای روزمره مدیریت سرور
 

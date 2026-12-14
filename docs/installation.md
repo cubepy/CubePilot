@@ -4,17 +4,17 @@ CubePilot is distributed **only** through
 [GitHub Releases](https://github.com/cubepy/CubePilot/releases). Do not install
 a build from anywhere else — you would be handing your SSH keys to a stranger.
 
-Each release publishes three Android APK variants and one Windows archive:
+Each release publishes three Android APK variants, Windows Setup and a portable archive:
 
-| File (v0.5.0) | Platform |
+| File (v0.6.0) | Platform |
 | --- | --- |
-| `CubePilot_v0.5.0_arm64_v8a.apk` | Most current Android phones |
-| `CubePilot_v0.5.0_armeabi_v7a.apk` | 32-bit ARM Android devices |
-| `CubePilot_v0.5.0_x86_64.apk` | Compatible x86_64 Android devices/emulators |
-| `CubePilot_v0.5.0_windows_x64.zip` | 64-bit Windows 10 1809 and newer |
+| `CubePilot_v0.6.0_arm64_v8a.apk` | Most current Android phones |
+| `CubePilot_v0.6.0_armeabi_v7a.apk` | 32-bit ARM Android devices |
+| `CubePilot_v0.6.0_x86_64.apk` | Compatible x86_64 Android devices/emulators |
+| `CubePilot_v0.6.0_windows_x64.zip` | 64-bit Windows 10 1809 and newer |
+| `CubePilot_v0.6.0_windows_x64_setup.exe` | Windows per-user installer |
 
-There is no installer, no MSIX and no store listing. Anything else claiming to
-be CubePilot is not.
+Setup and ZIP are official Windows distributions. There is no MSIX or store listing.
 
 ---
 
@@ -56,7 +56,25 @@ key that opens it, and no update needs you to.
 
 ## Windows
 
-The Windows build is portable. There is nothing to install.
+### Recommended: Setup
+
+Download the `_windows_x64_setup.exe` file. Setup installs into your local
+Programs folder without requesting administrator access. It creates a Start
+Menu entry and offers an optional desktop shortcut.
+
+Run the newer Setup to upgrade; there is no need to uninstall first. Settings
+also offers **Install and exit CubePilot** for newer releases with a published
+SHA-256 digest. The app downloads and verifies the installer before launching
+it. This closes active sessions; finish your work first.
+
+Closing the window hides it when tray integration is enabled and available.
+Choose **Exit CubePilot** from the tray menu to quit completely. Disable tray
+integration in Settings for normal close behavior.
+
+The current build is unsigned. Publisher signing is supported in the build
+pipeline but no publisher certificate has been configured.
+
+### Portable ZIP
 
 1. Download the `.zip` from the
    [latest release](https://github.com/cubepy/CubePilot/releases/latest).
@@ -89,14 +107,16 @@ servers with it. Use **Settings → Backup → Export** for that.
 
 ### Uninstalling
 
-Delete the folder. To remove your data as well, delete the `%APPDATA%` path
+For Setup installations use Windows Settings → Apps → CubePilot → Uninstall.
+For portable installations delete the extracted program folder. Both leave
+your encrypted workspace in place. To remove your data as well, delete the `%APPDATA%` path
 above — export a backup first if you might want it back.
 
 ---
 
 ## Verifying your download
 
-Every release lists the SHA-256 of both files at the bottom of its release
+Every release lists the SHA-256 of all published files at the bottom of its release
 notes, under **Checksums**.
 
 **Windows (PowerShell):**

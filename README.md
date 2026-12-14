@@ -20,15 +20,15 @@
 
 ## Download
 
-**[v0.5.0 is available](https://github.com/cubepy/CubePilot/releases/tag/v0.5.0)** — resumable transfers, tmux shells, custom terminal keys, Windows tray, update notices and health comparisons.
+**[v0.6.0 is available](https://github.com/cubepy/CubePilot/releases/tag/v0.6.0)** — Windows Setup, single-instance launch, remembered window placement and verified installer updates.
 
 | Android | Windows |
 | :--- | :--- |
-| **[Download APK · ARM64](https://github.com/cubepy/CubePilot/releases/download/v0.5.0/CubePilot_v0.5.0_arm64_v8a.apk)** | **[Download portable ZIP · x64](https://github.com/cubepy/CubePilot/releases/download/v0.5.0/CubePilot_v0.5.0_windows_x64.zip)** |
-| For most current phones | Extract and run `cubepilot.exe` |
-| [32-bit ARM](https://github.com/cubepy/CubePilot/releases/download/v0.5.0/CubePilot_v0.5.0_armeabi_v7a.apk) · [x86_64](https://github.com/cubepy/CubePilot/releases/download/v0.5.0/CubePilot_v0.5.0_x86_64.apk) | Windows 10 1809 or newer, 64-bit |
+| **[Download APK · ARM64](https://github.com/cubepy/CubePilot/releases/download/v0.6.0/CubePilot_v0.6.0_arm64_v8a.apk)** | **[Download Windows Setup · x64](https://github.com/cubepy/CubePilot/releases/download/v0.6.0/CubePilot_v0.6.0_windows_x64_setup.exe)** |
+| For most current phones | Install for your Windows account; portable ZIP also available |
+| [32-bit ARM](https://github.com/cubepy/CubePilot/releases/download/v0.6.0/CubePilot_v0.6.0_armeabi_v7a.apk) · [x86_64](https://github.com/cubepy/CubePilot/releases/download/v0.6.0/CubePilot_v0.6.0_x86_64.apk) | Windows 10 1809 or newer, 64-bit |
 
-Android 8.0+ · [Installation guide](docs/installation.md) · [Release notes & SHA-256 checksums](https://github.com/cubepy/CubePilot/releases/tag/v0.5.0) · [All releases](https://github.com/cubepy/CubePilot/releases)
+Android 8.0+ · [Installation guide](docs/installation.md) · [Release notes & SHA-256 checksums](https://github.com/cubepy/CubePilot/releases/tag/v0.6.0) · [All releases](https://github.com/cubepy/CubePilot/releases)
 
 ## Your everyday server toolkit
 

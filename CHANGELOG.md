@@ -12,6 +12,26 @@ Every entry corresponds to a build published on the
 
 Work in progress is tracked in [docs/roadmap.md](docs/roadmap.md).
 
+## [0.6.0] - 2026-12-14
+
+Windows desktop installation and update improvements.
+
+## Added
+
+- Per-user Windows Setup, Start Menu and optional desktop shortcuts, standard uninstall and upgrades preserving the encrypted vault.
+- Single-instance launch and remembered window placement.
+- Closing hides the window when the tray is available; Exit CubePilot in the tray menu closes the process.
+- Update checks prefer Setup. Settings can download and verify GitHub SHA-256 before launching Setup and exiting. Active sessions close when Install and exit is chosen.
+- Optional publisher signing for the executable and Setup. No certificate means unsigned builds, with no verified publisher claim.
+
+## Downloads
+
+Windows Setup and portable ZIP; Android ARM64, ARM32 and x86_64 APKs.
+
+## Verification limits
+
+Physical Sleep/Resume, network switching and multi-monitor/DPI checks require a Windows device run. A successful build alone does not establish those checks passed.
+
 ## [0.5.0] - 2026-10-10
 
 Keep your work when the connection drops, and reach it faster on both platforms.
